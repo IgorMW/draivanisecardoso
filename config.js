@@ -218,7 +218,7 @@ const siteConfig = {
     // Imagens do Site (escolhidas pela Dra. Ivanise)
     // ========================================
     images: {
-        hero: "assets/images/dra-ivanise-sentada-em-seu-escritório.png",
+        hero: "assets/images/dra-ivanise-sentada-em-seu-consultorio.png",
         gallery: [
             {
                 src: "assets/images/dra-ivanise-com-vestido-preto-sentada-no-sofa.png",
@@ -233,7 +233,7 @@ const siteConfig = {
                 subtitle: "Alinhadores transparentes"
             },
             {
-                src: "assets/images/dra-ivanise-cardoso-entregando-kit-invisalign.png",
+                src: "assets/images/dra-ivanise-entregando-kit-invisalign.png",
                 alt: "Dra. Ivanise entregando kit Invisalign",
                 title: "Atendimento Personalizado",
                 subtitle: "Cuidado em cada detalhe"
