@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background Circle -->
+  <circle cx="200" cy="200" r="200" fill="#e8f5e9"/>
+  
+  <!-- Hair Back (Long) -->
+  <ellipse cx="200" cy="190" rx="100" ry="120" fill="#424242"/>
+  
+  <!-- Face -->
+  <ellipse cx="200" cy="200" rx="75" ry="90" fill="#fdd2a4"/>
+  
+  <!-- Hair Style (Long with Waves) -->
+  <path d="M 100 150 Q 200 125 300 150 Q 305 180 295 200 Q 290 240 285 270 Q 280 280 270 280 Q 265 250 260 220 Q 200 190 140 220 Q 135 250 130 280 Q 120 280 115 270 Q 110 240 105 200 Q 95 180 100 150" fill="#424242"/>
+  
+  <!-- Hair Strands -->
+  <path d="M 130 160 Q 125 200 120 240" stroke="#424242" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 270 160 Q 275 200 280 240" stroke="#424242" stroke-width="8" fill="none" stroke-linecap="round"/>
+  
+  <!-- Eyes (Happy and Confident) -->
+  <ellipse cx="175" cy="195" rx="10" ry="15" fill="#59493b"/>
+  <ellipse cx="225" cy="195" rx="10" ry="15" fill="#59493b"/>
+  <ellipse cx="177" cy="191" rx="4" ry="5" fill="white"/>
+  <ellipse cx="227" cy="191" rx="4" ry="5" fill="white"/>
+  
+  <!-- Eye Sparkles -->
+  <circle cx="180" cy="198" r="2" fill="white" opacity="0.8"/>
+  <circle cx="230" cy="198" r="2" fill="white" opacity="0.8"/>
+  
+  <!-- Eyebrows (Friendly) -->
+  <path d="M 158 182 Q 175 177 192 182" stroke="#424242" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 208 182 Q 225 177 242 182" stroke="#424242" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <path d="M 200 210 Q 195 218 200 223" stroke="#e8c4a0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Mouth (Big Smile) -->
+  <path d="M 170 235 Q 200 255 230 235" stroke="#d4a5a5" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 170 235 Q 200 250 230 235" fill="#ffffff"/>
+  <ellipse cx="200" cy="242" rx="30" ry="8" fill="#ffffff"/>
+  
+  <!-- Dimples -->
+  <path d="M 155 240 Q 152 245 155 248" stroke="#e8c4a0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 245 240 Q 248 245 245 248" stroke="#e8c4a0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Blush (Happy) -->
+  <ellipse cx="145" cy="218" rx="18" ry="12" fill="#ffccbc" opacity="0.4"/>
+  <ellipse cx="255" cy="218" rx="18" ry="12" fill="#ffccbc" opacity="0.4"/>
+  
+  <!-- Neck -->
+  <rect x="180" y="280" width="40" height="45" fill="#fdd2a4"/>
+  
+  <!-- Casual Top -->
+  <path d="M 90 325 Q 200 315 310 325 L 310 400 L 90 400 Z" fill="#4caf50"/>
+  
+  <!-- Collar (Round neck) -->
+  <ellipse cx="200" cy="320" rx="35" ry="15" fill="none" stroke="#4caf50" stroke-width="8"/>
+  
+  <!-- Simple Necklace -->
+  <path d="M 170 295 Q 200 310 230 295" stroke="#ffd700" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="310" r="8" fill="#ffd700"/>
+  
+  <!-- Earrings (Hoops) -->
+  <circle cx="118" cy="225" r="8" fill="none" stroke="#ffd700" stroke-width="3"/>
+  <circle cx="282" cy="225" r="8" fill="none" stroke="#ffd700" stroke-width="3"/>
+</svg>
